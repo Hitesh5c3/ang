@@ -1,0 +1,11 @@
+div{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+img{
+    height: 70px;
+    width: 70px;
+    border-radius: 50px;
+    margin: 20px;
+}
